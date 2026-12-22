@@ -1,0 +1,18 @@
+# Virtual environment (like node_modules): rebuilt with `uv sync`
+.venv/
+
+# Python bytecode cache, auto-generated on every run
+__pycache__/
+*.pyc
+
+# SQLite database file: local data, not code
+db.sqlite3
+
+# Secrets and local config
+.env
+.env.*
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store

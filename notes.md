@@ -1,0 +1,2 @@
+- How a request travels in Django
+- request -> router -> viewset -> serializer -> model -> DB, and then back out as JSON
