@@ -15,8 +15,10 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
 
+# this holds the base URL; anything starting with v1/referrals/ belongs to the referrals app
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('v1/referrals/', include('referrals.urls')),
 ]
